@@ -469,13 +469,13 @@
    26
   ],
   [
+   1,
    0,
    0,
    0,
    0,
    0,
-   0,
-   1
+   2
   ]
  ],
  "months": [
@@ -528,11 +528,11 @@
    "oct"
   ]
  ],
- "total": 2123,
- "active_days": 169,
+ "total": 1993,
+ "active_days": 170,
  "best_week": 230,
- "current_streak": 44,
- "longest_streak": 44,
+ "current_streak": 45,
+ "longest_streak": 45,
  "weekly": [
   15,
   47,
@@ -586,7 +586,7 @@
   47,
   230,
   196,
-  1
+  3
  ],
  "public_repos": 43
 }
