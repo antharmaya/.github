@@ -13,8 +13,8 @@
 > Software for work that happens off the grid: no signal, Indian scripts,
 > paper and WhatsApp.
 
-A one-person studio in Tirupati, India. Each product ships to a real business
-first and is used there every day before anyone else sees it.
+A one-person studio in Tirupati, India. Each product is used every day in
+real work before anyone else sees it.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/antharmaya/.github/main/profile/assets/s-projects-dark.svg">
@@ -25,13 +25,9 @@ first and is used there every day before anyone else sees it.
 A PDF editor that edits text in the document's own font, and turns old-font
 Hindi, Bengali, Tamil, Malayalam and Telugu PDFs into Unicode.
 
-**Yaana** · transport operations · private, in daily use
-Trips, bills, owner payments and slips with a UPI QR, for a transport business
-in Andhra. Works with no signal on Android; syncs when the signal comes back.
-
 **sync engine** · offline sync on Cloudflare · being extracted
-The sync under Yaana as its own open-source library: a phone outbox, a D1
-change log, conflicts instead of silent overwrites.
+Offline sync for Android apps on Cloudflare, as an open-source library: a
+phone outbox, a D1 change log, conflicts instead of silent overwrites.
 
 Open tools from earlier work on AI agents (MIT, or MIT/Apache-2.0):
 [deedroll](https://github.com/antharmaya/deedroll) (what an MCP server's code really does) ·
