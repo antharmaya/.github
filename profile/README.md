@@ -36,4 +36,4 @@ Nothing is uploaded unless you add your own AI key.
 - [**systems-forge**](https://github.com/antharmaya/sys-forge): Tested bash and Python building blocks for code that agents write
 - [**agent-linux-control**](https://github.com/antharmaya/agent-linux-control): Lets a coding agent see and use a Linux desktop
 
-A one-person studio in Tirupati, India, run by [Harsha](https://github.com/varbees).
+A one-person studio in India, run by [Harsha](https://github.com/varbees).
