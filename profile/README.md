@@ -1,56 +1,39 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/antharmaya/.github/main/profile/assets/header-dark.svg">
-  <img src="https://raw.githubusercontent.com/antharmaya/.github/main/profile/assets/header-light.svg" alt="antharmaya labs — agent and systems infrastructure" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/antharmaya/.github/main/profile/assets/hero-labs-dark.svg">
+  <img src="https://raw.githubusercontent.com/antharmaya/.github/main/profile/assets/hero-labs-light.svg" alt="Antharmaya Labs. Small software, made exactly. An independent software studio in India." width="100%">
 </picture>
 
-[antharmaya.com](https://antharmaya.com) · [x](https://x.com/varbees) · [tools](https://antharmaya.com/tools)
+[antharmaya.com](https://antharmaya.com) · [tools](https://antharmaya.com/tools) · [x](https://x.com/varbees) · [hello@antharmaya.com](mailto:hello@antharmaya.com)
+
+We pick one job people do badly by hand and build the tool that does it right.
+It should work on your own device, in your own script, and without a signal.
+
+### What we make
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/antharmaya/.github/main/profile/assets/s-about-dark.svg">
-  <img src="https://raw.githubusercontent.com/antharmaya/.github/main/profile/assets/s-about-light.svg" alt="about" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/antharmaya/.github/main/profile/assets/works-dark.svg">
+  <img src="https://raw.githubusercontent.com/antharmaya/.github/main/profile/assets/works-light.svg" alt="Three drawings. Vraya: a page with one Telugu word changed. Siphon: its mark among kept pictures. Vectored: a half circle of pixels turned into one clean curve." width="100%">
 </picture>
 
-> Software for work that happens off the grid: no signal, Indian scripts,
-> paper and WhatsApp.
+**Vraya** · documents in Indian scripts · private preview\
+A PDF editor that changes a word in the document's own font, and turns old-font
+Hindi, Bengali, Tamil, Malayalam and Telugu PDFs into text you can search. An
+Android app that works fully offline is in the making.
 
-A one-person studio in Tirupati, India. Each product is used every day in
-real work before anyone else sees it.
+**Siphon** · a library of your own · in testing, on Android\
+Video, sound, pictures and whole pages, kept on your phone and there without a
+signal. No account.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/antharmaya/.github/main/profile/assets/s-projects-dark.svg">
-  <img src="https://raw.githubusercontent.com/antharmaya/.github/main/profile/assets/s-projects-light.svg" alt="projects" width="100%">
-</picture>
+[**Vectored**](https://antharmaya.com/tools/vectored) · pictures into clean curves · live, free\
+Turns a picture into an SVG, or a DXF for a laser cutter, in your browser.
+Nothing is uploaded unless you add your own AI key.
 
-**Vraya** · documents in Indian scripts · private
-A PDF editor that edits text in the document's own font, and turns old-font
-Hindi, Bengali, Tamil, Malayalam and Telugu PDFs into Unicode.
+### Open tools for people who run AI agents
 
-**sync engine** · offline sync on Cloudflare · being extracted
-Offline sync for Android apps on Cloudflare, as an open-source library: a
-phone outbox, a D1 change log, conflicts instead of silent overwrites.
+- [**deedroll**](https://github.com/antharmaya/deedroll): Checks what an MCP server's code really does against what its listing says
+- [**rateguard**](https://github.com/varbees/rateguard): Token budgets, loop kills and circuit breakers for AI agents, in Go, Node and Python
+- [**memory bridge**](https://github.com/antharmaya/mem-bridge): One searchable memory of every coding-agent chat on your machine
+- [**systems-forge**](https://github.com/antharmaya/sys-forge): Tested bash and Python building blocks for code that agents write
+- [**agent-linux-control**](https://github.com/antharmaya/agent-linux-control): Lets a coding agent see and use a Linux desktop
 
-Open tools from earlier work on AI agents (MIT, or MIT/Apache-2.0):
-[deedroll](https://github.com/antharmaya/deedroll) (what an MCP server's code really does) ·
-[rateguard](https://github.com/varbees/rateguard) (token budgets, loop kills) ·
-[token cost](https://github.com/antharmaya/tokencost) (price a whole agent run) ·
-[memory bridge](https://github.com/antharmaya/mem-bridge) ·
-[agent-linux-control](https://github.com/antharmaya/agent-linux-control) ·
-[systems-forge](https://github.com/antharmaya/sys-forge) ·
-[siphon](https://github.com/antharmaya/siphon) ·
-[council of hats](https://github.com/antharmaya/council-of-hats) (archived) ·
-[stallwatch](https://github.com/varbees/stallwatch) (archived)
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/antharmaya/.github/main/profile/assets/s-stats-dark.svg">
-  <img src="https://raw.githubusercontent.com/antharmaya/.github/main/profile/assets/s-stats-light.svg" alt="stats" width="100%">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/antharmaya/.github/main/profile/assets/stats-dark.svg">
-  <img src="https://raw.githubusercontent.com/antharmaya/.github/main/profile/assets/stats-light.svg" alt="languages by bytes written, and the year" width="100%">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/antharmaya/.github/main/profile/assets/calendar-dark.svg">
-  <img src="https://raw.githubusercontent.com/antharmaya/.github/main/profile/assets/calendar-light.svg" alt="a year of daily contributions" width="100%">
-</picture>
+A one-person studio in Tirupati, India, run by [Harsha](https://github.com/varbees).
